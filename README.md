@@ -3,8 +3,7 @@
 
 Interactive Tableau dashboard on PhonePe Pulse data (2018 to 2022).
 
-**Live dashboard:**https://public.tableau.com/app/profile/chinmay.lokhande/viz/Book1_17985524696330/OverviewDashboard?publish=yes)
-
+**Live dashboard:** https://public.tableau.com/app/profile/chinmay.lokhande/viz/Book1_17985524696330/OverviewDashboard?publish=yes
 ## Features
 - India state map
 - 10 selectable metrics: transaction value, transaction count, registered users, average transaction value, transactions per user, value per user, YoY value growth, YoY count growth, value CAGR, national share
